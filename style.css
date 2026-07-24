@@ -124,11 +124,14 @@ header {
 .hero-buttons {
     margin-top: 30px;
     display: flex;
+    flex-wrap: wrap;
     gap: 15px;
 }
 
 .btn {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     padding: 12px 25px;
     border-radius: 6px;
     text-decoration: none;
